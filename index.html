@@ -8,9 +8,11 @@
   <title>Abhishek Rai — Machine Learning Engineer</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <script src="motion.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
   <header class="site-header">
     <div class="wrap nav">
       <a class="brand" href="#top" aria-label="Abhishek Rai, home"><span class="brand-mark">ar<span>.</span></span><span class="brand-name">Abhishek Rai</span></a>
@@ -24,12 +26,12 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="eyebrow"><span class="status-dot"></span> Senior machine learning engineer <span class="slash">/</span> AI builder</p>
-          <h1>From research<br>to <em>real-world</em><br>impact<span class="period">.</span></h1>
+          <h1><span class="hero-line">From research</span><br><span class="hero-line">to <em>real-world</em></span><br><span class="hero-line">impact<span class="period">.</span></span></h1>
           <p class="hero-description">I'm Abhishek Rai. I build production AI, computer vision, and intelligent products that solve consequential problems.</p>
           <div class="hero-actions">
             <a class="button button-lime" href="#projects">Explore projects <span aria-hidden="true">↘</span></a>
@@ -37,6 +39,7 @@
           </div>
         </div>
         <div class="hero-art">
+          <div class="hero-orbit" aria-hidden="true"><span></span><span></span><i></i><b>AI / ENGINEERING / IMPACT</b></div>
           <div class="hero-card">
             <p class="hero-card-label">SELECTED IMPACT <span>↗</span></p>
             <div class="hero-card-item"><strong>1M<span>+</span></strong><p>medical images supported by data infrastructure <small>Qure.ai / Healthcare AI</small></p></div>
@@ -49,7 +52,11 @@
       </div>
     </section>
 
-    <section class="intro section" id="about">
+    <div class="signal-band" aria-hidden="true">
+      <div class="signal-track"><span>COMPUTER VISION</span><i>✳</i><span>GENERATIVE AI</span><i>✳</i><span>BUILT FOR IMPACT</span><i>✳</i><span>COMPUTER VISION</span><i>✳</i><span>GENERATIVE AI</span><i>✳</i><span>BUILT FOR IMPACT</span></div>
+    </div>
+
+    <section class="intro section" id="about" tabindex="-1">
       <div class="wrap intro-grid">
         <div><p class="section-kicker"><span>01</span> / THE SHORT VERSION</p><h2>Curiosity, meet<br><em>real-world impact.</em></h2></div>
         <div class="intro-copy">
@@ -67,7 +74,7 @@
       </div>
     </section>
 
-    <section class="work section" id="work">
+    <section class="work section" id="work" tabindex="-1">
       <div class="wrap">
         <div class="section-heading">
           <div><p class="section-kicker"><span>02</span> / EXPERIENCE</p><h2>Built to make<br><em>a difference.</em></h2></div>
@@ -99,7 +106,7 @@
       </div>
     </section>
 
-    <section class="projects section" id="projects">
+    <section class="projects section" id="projects" tabindex="-1">
       <div class="wrap">
         <div class="section-heading project-heading">
           <div><p class="section-kicker"><span>03</span> / PERSONAL PROJECTS</p><h2>Made with<br><em>curiosity.</em></h2></div>
@@ -148,7 +155,7 @@
       </div>
     </section>
 
-    <section class="toolkit section">
+    <section class="toolkit section" id="expertise" tabindex="-1">
       <div class="wrap toolkit-grid">
         <div><p class="section-kicker"><span>04</span> / WHAT I WORK WITH</p><h2>The tools behind<br><em>the thinking.</em></h2><p class="toolkit-intro">The right tool matters. Knowing how to use it to solve a real problem matters more.</p></div>
         <div class="skill-groups">
@@ -160,10 +167,29 @@
       <div class="wrap education"><span>THE FOUNDATION</span><p>B.Tech, Computer Science &amp; Engineering <span>— Dr. A.P.J. Abdul Kalam Technical University, 2015–2019</span></p></div>
     </section>
 
-    <section class="contact section" id="contact">
+    <section class="contact section" id="contact" tabindex="-1">
       <div class="wrap contact-inner"><p class="section-kicker"><span>05</span> / WHAT'S NEXT?</p><h2>Let's make something<br><em>that matters.</em></h2><p>Have an interesting problem, a bold idea, or just want to say hello? I'd love to hear from you.</p><a class="button button-lime" href="mailto:rai.rishiabhi96@gmail.com">Say hello <span aria-hidden="true">↗</span></a><div class="contact-decoration" aria-hidden="true">✳</div></div>
     </section>
   </main>
   <footer><div class="wrap footer-inner"><a class="brand footer-brand" href="#top"><span class="brand-mark">ar<span>.</span></span><span class="brand-name">Abhishek Rai</span></a><p>Thoughtful AI, built for the real world.</p><div class="footer-links"><a href="https://www.linkedin.com/in/abhi-rai96/">LinkedIn ↗</a><a href="https://github.com/AbhiRishi96">GitHub ↗</a><a href="mailto:rai.rishiabhi96@gmail.com">Email ↗</a></div></div></footer>
+  <details class="site-guide">
+    <summary aria-label="Explore the portfolio">
+      <span class="guide-avatar" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><rect x="7" y="9" width="34" height="28" rx="13" fill="#f3a292"/><circle cx="18" cy="21" r="2" fill="#302229"/><circle cx="30" cy="21" r="2" fill="#302229"/><path d="M19 28c3 2.5 7 2.5 10 0" fill="none" stroke="#302229" stroke-width="2" stroke-linecap="round"/><circle cx="37" cy="11" r="3" fill="#fff4ed"/></svg></span>
+      <span class="guide-summary">Explore<span>Navigate the portfolio</span></span>
+      <span class="guide-toggle" aria-hidden="true">＋</span>
+    </summary>
+    <div class="guide-panel">
+      <p class="guide-label">YOUR QUICK GUIDE</p>
+      <p class="guide-title">Where to next?</p>
+      <nav class="guide-nav" aria-label="Portfolio section guide">
+        <a href="#top"><span>01</span> Introduction <span aria-hidden="true">↗</span></a>
+        <a href="#about"><span>02</span> About <span aria-hidden="true">↗</span></a>
+        <a href="#work"><span>03</span> Experience <span aria-hidden="true">↗</span></a>
+        <a href="#projects"><span>04</span> Projects <span aria-hidden="true">↗</span></a>
+        <a href="#expertise"><span>05</span> Expertise <span aria-hidden="true">↗</span></a>
+        <a href="#contact"><span>06</span> Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </details>
 </body>
 </html>
